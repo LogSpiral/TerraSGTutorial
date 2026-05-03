@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TerraSGTutorialAnalyzer/TerraSGTutorialAnalyzer.csproj" />
+  <Project Path="TerraSGTutorial.csproj" />
+</Solution>

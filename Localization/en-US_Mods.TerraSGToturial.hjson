@@ -1,0 +1,41 @@
+Items: {
+	CopperStick: {
+		DisplayName: Copper Stick
+		Tooltip: ""
+	}
+
+	GoldStick: {
+		DisplayName: Gold Stick
+		Tooltip: ""
+	}
+
+	IronStick: {
+		DisplayName: Iron Stick
+		Tooltip: ""
+	}
+
+	LeadStick: {
+		DisplayName: Lead Stick
+		Tooltip: ""
+	}
+
+	PlatinumStick: {
+		DisplayName: Platinum Stick
+		Tooltip: ""
+	}
+
+	SilverStick: {
+		DisplayName: Silver Stick
+		Tooltip: ""
+	}
+
+	TinStick: {
+		DisplayName: Tin Stick
+		Tooltip: ""
+	}
+
+	TungstenStick: {
+		DisplayName: Tungsten Stick
+		Tooltip: ""
+	}
+}
